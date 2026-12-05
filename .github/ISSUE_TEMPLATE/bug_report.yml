@@ -1,0 +1,78 @@
+name: Bug report
+description: Something in RenderWeld doesn't work as documented.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Security problems must not be reported here: use the repository's Security tab or email security@renderweld.com.
+        Never paste secrets, licence keys or API keys into an issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of steps, manifest or request that shows the problem.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The RenderWeld version, image tag or commit.
+      placeholder: "the image tag you pulled, or a commit SHA"
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you run RenderWeld?
+      options:
+        - Docker (official image)
+        - Docker Compose
+        - Kubernetes
+        - From source
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine involved
+      multiple: true
+      options:
+        - Motion Canvas
+        - HTML and CSS
+        - HyperFrames
+        - Remotion
+        - Not engine-specific
+  - type: input
+    id: client
+    attributes:
+      label: Agent or client
+      description: For example Claude Code over MCP, or a REST call.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or output
+      description: Relevant log lines or error messages, with secrets removed.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this hasn't been reported.
+          required: true
+        - label: I removed secrets, licence keys and personal data from this report.
+          required: true
