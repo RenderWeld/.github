@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and FAQ
+    url: https://renderweld.com/help
+    about: How-to questions, setup help and the FAQ. Please don't open an issue for these.
+  - name: Report a security problem
+    url: https://renderweld.com/security
+    about: Never report security problems in public. Use the repository's Security tab or email security@renderweld.com.
+  - name: Licences, orders and partnerships
+    url: https://renderweld.com/contact
+    about: Licence keys, purchases, refunds, commercial use and partnerships.
